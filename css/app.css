@@ -54,3 +54,7 @@ nav button[aria-selected=true]{color:var(--ac)}nav button[aria-selected=true] sv
 .ro .add,.ro .x,.ro .edit-only{display:none!important}
 @media(max-width:620px){.chk{grid-template-columns:28px 1fr 36px}.chk .pj{grid-column:2}.row{grid-template-columns:1fr;gap:0}.time{padding-top:4px}h1{font-size:16px}}
 @media print{header,nav,.add,.x{display:none!important}.pane{display:block!important}body{background:#fff}}
+
+.h2{font-size:17px;margin:26px 0 10px}.sub i{font-style:normal;color:var(--mute);font-size:11px;margin-right:4px}.row.skip .card{opacity:.5}.row.skip b{text-decoration:line-through}.row.opt:before{border-style:dashed}
+.tag{background:var(--tint);color:var(--ac);border-radius:999px;font-size:11px;padding:1px 8px;font-weight:700}select{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:6px 8px;font:inherit;font-size:14px}
+.chk a{font-size:13px;color:var(--ac);font-weight:600}.chk:has(input[data-p^="contacts"]){grid-template-columns:1fr 1fr 1fr auto 36px}@media(max-width:620px){.chk:has(input[data-p^="contacts"]){grid-template-columns:1fr 1fr}}
