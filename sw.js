@@ -1,8 +1,9 @@
-const V='famgeth-v4',SHELL=['./','index.html','css/app.css','js/app.js','js/pwa.js','js/extra.js','data.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()))});
+const V='famgeth-v5',SHELL=['./','index.html','css/app.css','css/motion.css','js/app.js','js/extra.js','js/pwa.js','js/motion.js','data.json','manifest.webmanifest','manifest-view.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))))});
+self.addEventListener('message',e=>{if(e.data==='SKIP')self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
- const fresh=u.pathname.endsWith('data.json')||r.mode==='navigate'; /* jaringan dulu agar data terbaru muncul */
+ const fresh=u.pathname.endsWith('data.json')||r.mode==='navigate';
  e.respondWith((async()=>{const c=await caches.open(V);
   if(fresh){try{const n=await fetch(r);if(n.ok)c.put(u.pathname.endsWith('data.json')?r:'index.html',n.clone());return n}catch(_){return (await c.match(r,{ignoreSearch:true}))||(await c.match('index.html'))||Response.error()}}
   const h=await c.match(r);if(h)return h;
