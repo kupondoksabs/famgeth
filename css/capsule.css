@@ -1,4 +1,4 @@
-/* Famgeth v7: navigasi kapsul, lembar "Lainnya", dan penyempurnaan tampilan HP */
+/* Famgeth v8: navigasi kapsul, lembar "Lainnya", dan penyempurnaan tampilan HP (anti-slop: tanpa blur, tanpa glow) */
 :root{--cap-h:66px;--cap-b:calc(12px + env(safe-area-inset-bottom));--r:18px;--sh:0 1px 2px rgba(18,36,42,.05),0 8px 24px rgba(18,36,42,.06)}
 body{padding-bottom:calc(var(--cap-h) + 52px + env(safe-area-inset-bottom))}
 body.sh{overflow:hidden}
@@ -12,32 +12,32 @@ h1{font-size:17px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-web
 .mi{max-height:calc(100dvh - 150px);overflow:auto;overscroll-behavior:contain}
 .mi button{min-height:44px}
 
-/* ---------- Kapsul navigasi ---------- */
+/* ---------- Kapsul navigasi: permukaan opak + border, bayangan tipis ---------- */
 nav#nav{left:50%;right:auto;bottom:var(--cap-b);transform:translateX(-50%);width:min(calc(100% - 24px),420px);height:var(--cap-h);padding:6px 8px;gap:0;z-index:46;
  justify-content:space-between;align-items:center;overflow:visible;border-radius:999px;border:1px solid var(--line);
- background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);
- box-shadow:0 12px 32px rgba(18,36,42,.20),0 2px 6px rgba(18,36,42,.08)}
-:root[data-theme=dark] nav#nav{box-shadow:0 12px 32px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.04)}
+ background:var(--card);
+ box-shadow:0 2px 8px rgba(18,36,42,.07)}
+:root[data-theme=dark] nav#nav{box-shadow:none}
 nav#nav button{flex:1 1 0;min-width:0;max-width:none;height:100%;padding:4px 0;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:none;color:var(--mute);font-size:11px;font-weight:700;position:relative}
 nav#nav .ic{position:relative;display:grid;place-items:center;width:46px;height:28px;border-radius:999px;transition:background-color .2s,color .2s}
 nav#nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;background:none!important;padding:0!important}
 nav#nav .lb{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.1}
 nav#nav button[aria-current=page]{color:var(--ac)}
 nav#nav button[aria-current=page] .ic{background:var(--tint)}
-/* Kas: tombol utama, menonjol di tengah kapsul */
+/* Kas: tombol utama di tengah kapsul, solid tanpa glow */
 nav#nav button.fab{overflow:visible;color:var(--ac)}
-nav#nav .fab .ic{width:54px;height:54px;margin-top:-28px;border-radius:50%;background:var(--ac);color:var(--ac-ink);border:4px solid var(--bg);box-shadow:0 8px 18px color-mix(in srgb,var(--ac) 45%,transparent);transition:transform .25s var(--ez),box-shadow .25s}
+nav#nav .fab .ic{width:54px;height:54px;margin-top:-28px;border-radius:50%;background:var(--ac);color:var(--ac-ink);border:4px solid var(--bg);box-shadow:none;transition:transform .25s var(--ez)}
 nav#nav .fab .ic svg{width:24px;height:24px}
-nav#nav .fab[aria-current=page] .ic{background:var(--ac);transform:scale(1.08);box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 30%,transparent),0 8px 18px color-mix(in srgb,var(--ac) 45%,transparent)}
+nav#nav .fab[aria-current=page] .ic{background:var(--ac);transform:scale(1.08);box-shadow:0 0 0 3px var(--tint)}
 nav#nav .fab .ripple{display:none}
 nav#nav .fab .lb{margin-top:1px}
 .bd{position:absolute;top:-5px;right:2px;min-width:17px;height:17px;border-radius:9px;padding:0 4px;background:var(--bad);color:#fff;font-size:10px;font-weight:800;font-style:normal;line-height:13px;text-align:center;border:2px solid var(--card)}
 :root[data-theme=dark] .bd{color:#2b0600}
 
-/* ---------- Lembar "Lainnya" ---------- */
+/* ---------- Lembar "Lainnya": scrim + panel opak berborder ---------- */
 #sheetbg{position:fixed;inset:0;z-index:44;background:rgba(8,20,24,.5);opacity:0;pointer-events:none;transition:opacity .25s}
 #sheet{position:fixed;left:0;right:0;bottom:0;z-index:45;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:28px 28px 0 0;
- padding:10px 16px calc(var(--cap-h) + 44px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .35s var(--ez),visibility 0s .35s;box-shadow:0 -10px 40px rgba(0,0,0,.18)}
+ padding:10px 16px calc(var(--cap-h) + 44px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .35s var(--ez),visibility 0s .35s;box-shadow:0 -2px 12px rgba(0,0,0,.07)}
 body.sh #sheetbg{opacity:1;pointer-events:auto}
 body.sh #sheet{transform:none;visibility:visible;transition:transform .35s var(--ez),visibility 0s}
 #sheet .grip{width:40px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 12px}
