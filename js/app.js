@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),KEY='famgeth-trip-2026',RO=new URLSearchPar
 const rp=n=>'Rp'+Math.round(+n||0).toLocaleString('id-ID'),fm=n=>(+n||0).toLocaleString('id-ID');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const IC={Rundown:'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',Denah:'M3 7h18v10H3zM3 12h18',Anggaran:'M5 3h14v18H5zM9 7h6M9 12h6M9 16h6',Absen:'M5 12l5 5L20 7',Barang:'M6 8h12l1 12H5zM9 8a3 3 0 016 0',Peserta:'M16 8a4 4 0 11-8 0 4 4 0 018 0zM4 21a8 8 0 0116 0'};
-const TABS=['Rundown','Denah','Peserta','Anggaran','Absen','Barang'];let S,tab=0,sel=null,TH=localStorage.getItem('famgeth-theme')||'auto';
+const TABS=['Rundown','Denah','Peserta','Anggaran','Absen','Barang'];const PANES=[pRundown,pDenah,pPeserta,pRab,pAbsen,pBarang];let S,tab=0,sel=null,TH=localStorage.getItem('famgeth-theme')||'auto';
 const say=m=>{$('#st').textContent=m;clearTimeout(say.t);say.t=setTimeout(()=>$('#st').textContent='',2200)};
 const save=()=>{if(RO)return;syncC();try{localStorage.setItem(KEY,JSON.stringify(S));say('Tersimpan')}catch(e){say('Gagal menyimpan')}};
 const set=(p,v)=>{const k=p.split('.'),l=k.pop();k.reduce((o,x)=>o[x],S)[l]=v};
@@ -63,7 +63,7 @@ function draw(){syncC();document.documentElement.classList.toggle('ro',RO);docum
  $('#title').innerHTML=ed('title',S.title);document.title=S.title;
  stats();
  $('#nav').innerHTML=TABS.map((t,i)=>`<button role="tab" aria-selected="${i==tab}" data-act="tab" data-i="${i}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[t]}"/></svg>${t}</button>`).join('');
- $('#app').innerHTML=`<section class="pane on">${ksum()}${[pRundown,pDenah,pPeserta,pRab,pAbsen,pBarang][tab]()}</section>`;rabTot();
+ $('#app').innerHTML=`<section class="pane on">${ksum()}${PANES[tab]()}</section>`;rabTot();
  if(RO)document.querySelectorAll('#app input:not(#pq)').forEach(i=>i.disabled=true);
  const mn=[['wa','Salin rundown (WhatsApp)'],['wa2','Salin denah (WhatsApp)'],['print','Cetak / PDF'],['theme','Tema: '+{auto:'otomatis',light:'terang',dark:'gelap'}[TH]]];
  if(!RO)mn.push(['exp','Simpan data (data.json)'],['pull','Ambil data.json terbaru'],['imp','Buka cadangan'],['rst','Kembalikan data awal']);if(window.canInstall&&canInstall())mn.unshift(['inst','Pasang aplikasi']);
