@@ -380,7 +380,7 @@
    "a": 1000000,
    "b": 1000000,
    "s": "Kas famgeth",
-   "id": "0maqrhe"
+   "id": "xr6utll"
   },
   {
    "n": "E-toll",
@@ -390,7 +390,7 @@
    "a": 200000,
    "b": 200000,
    "s": "Kas famgeth",
-   "id": "c4v1czd"
+   "id": "t4in3i4"
   },
   {
    "sec": "B. Tangkuban Perahu · Hari 1"
@@ -403,7 +403,7 @@
    "a": 30000,
    "b": 40000,
    "s": "Kas famgeth",
-   "id": "6dq9b7g"
+   "id": "nh5kl5i"
   },
   {
    "n": "Tiket masuk mobil",
@@ -413,7 +413,7 @@
    "a": 30000,
    "b": 30000,
    "s": "Kas famgeth",
-   "id": "rvl9gry"
+   "id": "l9cq7q0"
   },
   {
    "n": "Tiket masuk bus",
@@ -423,7 +423,7 @@
    "a": 125000,
    "b": 135000,
    "s": "Kas famgeth",
-   "id": "zkez77v"
+   "id": "zrwlg30"
   },
   {
    "n": "Parkir 4 unit (paket)",
@@ -433,7 +433,7 @@
    "a": 25000,
    "b": 135000,
    "s": "Kas famgeth",
-   "id": "r8sv2nv"
+   "id": "9w3sjsh"
   },
   {
    "n": "Shuttle ontang-anting PP (opsional)",
@@ -443,7 +443,7 @@
    "a": 10000,
    "b": 10000,
    "s": "Kas famgeth",
-   "id": "wyngv1u"
+   "id": "f0pz164"
   },
   {
    "sec": "C. Pantai Santolo · Hari 2"
@@ -456,7 +456,7 @@
    "a": 10000,
    "b": 10000,
    "s": "Kas famgeth",
-   "id": "6wydvtx"
+   "id": "9b11a8o"
   },
   {
    "n": "Tiket anak",
@@ -466,7 +466,7 @@
    "a": 5000,
    "b": 7000,
    "s": "Kas famgeth",
-   "id": "rw5koca"
+   "id": "535ia4j"
   },
   {
    "n": "Parkir mobil",
@@ -476,7 +476,7 @@
    "a": 10000,
    "b": 10000,
    "s": "Kas famgeth",
-   "id": "okt3e0c"
+   "id": "2p2lnc6"
   },
   {
    "n": "Parkir bus/Hiace",
@@ -486,7 +486,7 @@
    "a": 15000,
    "b": 30000,
    "s": "Kas famgeth",
-   "id": "j2tcyte"
+   "id": "8z8hj9s"
   },
   {
    "sec": "D. Konsumsi (tarif porsi = asumsi)"
@@ -499,7 +499,7 @@
    "a": 20000,
    "b": 30000,
    "s": "Kas famgeth",
-   "id": "kslfo06"
+   "id": "wcsj20u"
   }
  ],
  "chk": [
@@ -547,7 +547,28 @@
  "pool": "",
  "att": {},
  "cols": [],
- "contacts": [],
+ "contacts": [
+  {
+   "n": "Valens",
+   "r": "Sopir Innova",
+   "t": ""
+  },
+  {
+   "n": "Zulfan",
+   "r": "Sopir Avanza",
+   "t": ""
+  },
+  {
+   "n": "Amal Sholeh",
+   "r": "Tuan rumah Bandung Timur",
+   "t": ""
+  },
+  {
+   "n": "Darurat",
+   "r": "Nomor darurat",
+   "t": "112"
+  }
+ ],
  "notes": {},
  "grp": {},
  "pay": {
@@ -555,9 +576,7 @@
   "Bp. Mubin": 100000,
   "Bp. Ali": 100000,
   "Bu Putri": 100000,
-  "Ica": 100000,
   "Alifah": 100000,
-  "Aca": 100000,
   "Zulfan": 100000,
   "Dias": 100000,
   "Yuli": 100000,
@@ -574,6 +593,7 @@
   "Syakila": 50000,
   "Kamila": 50000,
   "Bu Indra": 100000,
+  "Icha": 50000,
   "Bp. Anang": 100000,
   "Ibi": 100000,
   "Rama": 100000,
@@ -595,7 +615,8 @@
   "Gerbi": 100000,
   "Ilham": 100000,
   "Fadil": 100000,
-  "Kayyisa": 50000
+  "Risya": 100000,
+  "Salza": 100000
  },
  "real": {},
  "planB": [
@@ -705,7 +726,7 @@
    "s": "Pasti"
   },
   {
-   "n": "Ica",
+   "n": "Risya",
    "k": "Dewasa",
    "g": "",
    "u": "",
@@ -715,7 +736,7 @@
    "s": "Pasti"
   },
   {
-   "n": "Aca",
+   "n": "Salza",
    "k": "Dewasa",
    "g": "",
    "u": "",
@@ -915,7 +936,7 @@
    "s": "Pasti"
   },
   {
-   "n": "Kayyisa",
+   "n": "Icha",
    "k": "Anak",
    "g": "",
    "u": "",
@@ -973,6 +994,16 @@
    "f": "Bp. Supri",
    "a": "",
    "s": "Pasti"
+  },
+  {
+   "n": "Ponde",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Batal"
   },
   {
    "n": "Essam",
@@ -1176,9 +1207,9 @@
   }
  ],
  "auto": 1,
+ "hcSel": "0.2",
  "led": [],
  "hc": {
   "0.2": {}
- },
- "hcSel": "0.2"
+ }
 }
