@@ -158,3 +158,10 @@ body:not(.ro) :is(input,select):disabled{color:var(--dis);-webkit-text-fill-colo
 .ro .add,.ro .x,.ro .edit-only{display:none!important}
 @media(max-width:620px){.chk{grid-template-columns:28px 1fr 36px}.chk .pj{grid-column:2}.row{grid-template-columns:1fr;gap:0}.time{padding-top:0;margin-bottom:var(--s1)}.chk:has(input[data-p^="contacts"]){grid-template-columns:1fr 1fr}}
 @media print{header,nav,.add,.x{display:none!important}.pane{display:block!important}body{background:#fff}}
+
+/* ---------- Peserta: sortir & peringatan data ---------- */
+.tbl th.srt{cursor:pointer;-webkit-user-select:none;user-select:none}
+.tbl th[aria-sort=ascending]::after{content:" ↑"}.tbl th[aria-sort=descending]::after{content:" ↓"}
+@media(hover:hover){.tbl th.srt:hover{background:var(--chip)}}
+.pf select{flex:1 1 170px;min-width:0}
+.wn{margin-bottom:var(--s4);border-left:6px solid var(--warn)}.wn b{color:var(--ink);font-weight:500}.wn .sub{display:block;color:var(--mute);font-size:var(--fs-ui);line-height:1.45;margin-top:2px}
