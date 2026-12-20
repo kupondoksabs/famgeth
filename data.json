@@ -593,7 +593,6 @@
   "Syakila": 50000,
   "Kamila": 50000,
   "Bu Indra": 100000,
-  "Icha": 50000,
   "Bp. Anang": 100000,
   "Ibi": 100000,
   "Rama": 100000,
@@ -616,7 +615,8 @@
   "Ilham": 100000,
   "Fadil": 100000,
   "Risya": 100000,
-  "Salza": 100000
+  "Salza": 100000,
+  "Kayyisa": 50000
  },
  "real": {},
  "planB": [
@@ -936,7 +936,7 @@
    "s": "Pasti"
   },
   {
-   "n": "Icha",
+   "n": "Kayyisa",
    "k": "Anak",
    "g": "",
    "u": "",
