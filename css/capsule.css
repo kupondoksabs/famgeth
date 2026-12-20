@@ -86,3 +86,12 @@ h1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow
  .tbl.stack tr.off{opacity:.55}
 }
 @media print{nav#nav,#sheet,#sheetbg{display:none!important}}
+
+/* ---------- Tombol segarkan data di header ---------- */
+.rf{--ov:#0000000A;flex:none;width:var(--tap);height:var(--tap);padding:0;border-radius:var(--r-full);background:#FFFFFF;color:#000000;display:grid;place-items:center;margin-left:auto}
+.rf svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(hover:hover){.rf:not(:disabled):hover{background:#E2E2E2}}
+.rf.spin svg{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+header .in{align-items:flex-start}
+.ttl{flex:1}
