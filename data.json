@@ -1,7 +1,1231 @@
 {
  "title": "Rencana Perjalanan Famgeth 23–24 Desember 2026",
  "sub": "SABS → Tangkuban Perahu → Bandung Timur → Pantai Santolo → SABS",
- "peserta": 46,
+ "peserta": 50,
+ "iuran": 100000,
+ "days": [
+  {
+   "title": "Hari 1 · Rabu, 23 Desember — SABS → Tangkuban Perahu → Bandung Timur",
+   "rows": [
+    [
+     "04.00",
+     "Kumpul di SABS, cek peserta & kendaraan",
+     "SABS",
+     "—",
+     "Pembagian penumpang mengikuti denah kendaraan"
+    ],
+    [
+     "04.30",
+     "Briefing, doa perjalanan, bagi konsumsi bungkus",
+     "SABS",
+     "Sarapan dibungkus dari SABS",
+     "Bekal siang & sore ikut dibawa"
+    ],
+    [
+     "05.00",
+     "Berangkat konvoi menuju Lembang (tol Jakarta–Cikampek → Cipularang)",
+     "SABS → Lembang",
+     "—",
+     "Tentukan mobil pemandu depan & penyapu belakang; e-toll cukup",
+     1
+    ],
+    [
+     "07.30",
+     "Istirahat di rest area (toilet dan cek BBM)",
+     "Rest area tol",
+     "Sarapan bungkus",
+     "±20–30 menit; hitung peserta sebelum jalan"
+    ],
+    [
+     "09.00",
+     "Tiba di Tangkuban Perahu, beli tiket & parkir",
+     "Lembang",
+     "—",
+     "Jika bus wajib parkir di gerbang bawah → shuttle ontang-anting"
+    ],
+    [
+     "09.15",
+     "Wisata Kawah Ratu & sekitarnya, foto bersama",
+     "Tangkuban Perahu",
+     "—",
+     "Anak didampingi; waspadai bau belerang & cuaca dingin"
+    ],
+    [
+     "12.00",
+     "Shalat Dzuhur & makan siang",
+     "Area wisata",
+     "Makan siang bungkus SABS",
+     "Sampah dibawa kembali"
+    ],
+    [
+     "13.00",
+     "Turun dari Tangkuban Perahu",
+     "Lembang",
+     "—",
+     "Putuskan lanjut Braga atau langsung ke Bandung Timur",
+     1
+    ],
+    [
+     "14.00",
+     "OPSIONAL: Braga (jalan kaki, foto, shalat Ashar)",
+     "Braga, Bandung",
+     "—",
+     "Hanya jika waktu memungkinkan; jangan lewat 16.30"
+    ],
+    [
+     "16.30",
+     "Berangkat menuju Bandung Timur",
+     "Braga/Lembang → Bandung Timur",
+     "—",
+     "±1–1,5 jam, jalur padat musim libur",
+     1
+    ],
+    [
+     "17.45",
+     "Tiba di Bandung Timur, serah terima tempat menginap, shalat Maghrib",
+     "Amal Sholeh",
+     "Makan sore/malam bungkus SABS",
+     "Pembagian tempat tidur laki-laki / perempuan / keluarga"
+    ],
+    [
+     "21.00",
+     "Memasak nasi dan lauk untuk sarapan di pantai (beras dari SABS)",
+     "Dapur Amal Sholeh",
+     "—",
+     "Dimasak tim rombongan; tuan rumah menyediakan fasilitas"
+    ],
+    [
+     "22.00",
+     "Nasi dibungkus, briefing Hari 2, istirahat",
+     "Bandung Timur",
+     "—",
+     "Tidur lebih awal; alarm 01.30"
+    ]
+   ]
+  },
+  {
+   "title": "Hari 2 · Kamis, 24 Desember — Bandung Timur → Pantai Santolo → SABS",
+   "rows": [
+    [
+     "03.00",
+     "Bangun, siap-siap, mandi/wudhu, packing",
+     "Bandung Timur",
+     "—",
+     "Cek barang tertinggal"
+    ],
+    [
+     "03.30",
+     "Berangkat menuju Pantai Santolo (Pameungpeuk, Garut)",
+     "Bandung Timur → Santolo",
+     "—",
+     "Jalur berkelok; sopir bergantian jika memungkinkan",
+     1
+    ],
+    [
+     "04.30",
+     "Shalat Subuh & istirahat singkat di masjid/SPBU",
+     "Jalur Garut",
+     "—",
+     "Cek BBM sebelum masuk jalur selatan"
+    ],
+    [
+     "06.00",
+     "Tiba di Pantai Santolo, beli tiket & parkir",
+     "Pantai Santolo",
+     "—",
+     "Kemungkinan tarif hari libur"
+    ],
+    [
+     "06.30",
+     "Sarapan bersama",
+     "Pantai Santolo",
+     "Ayam SABS + nasi",
+     "—"
+    ],
+    [
+     "07.00",
+     "Wisata pantai, foto bersama, main di zona aman",
+     "Pantai Santolo",
+     "—",
+     "Anak wajib didampingi; hindari ombak besar"
+    ],
+    [
+     "11.00",
+     "Bilas, ganti pakaian, shalat Dzuhur, makan siang",
+     "Pantai Santolo",
+     "Makan siang (dana dapur)",
+     "—",
+     ""
+    ],
+    [
+     "12.00",
+     "Berangkat pulang menuju SABS",
+     "Santolo → Bekasi",
+     "—",
+     "±8–9 jam termasuk istirahat; hitung peserta tiap kendaraan",
+     1
+    ],
+    [
+     "15.00",
+     "Istirahat (toilet, isi BBM)",
+     "Jalur Garut–Bandung",
+     "—",
+     "Siapkan e-toll sebelum Cipularang"
+    ],
+    [
+     "20.30",
+     "Tiba di SABS, makan sore/malam",
+     "SABS",
+     "Makan sore (dana kas)",
+     "Terima kasih & evaluasi singkat; kendaraan dikembalikan"
+    ]
+   ]
+  }
+ ],
+ "veh": [
+  {
+   "n": "Toyota Innova",
+   "c": 3,
+   "l": [
+    [
+     "1",
+     ".",
+     "D"
+    ],
+    [
+     "2",
+     "3",
+     "4"
+    ],
+    [
+     "5",
+     "6",
+     "7"
+    ]
+   ],
+   "d": "Valens",
+   "s": [
+    "Bp. Mubin",
+    "Bp. Ali",
+    "Bu Putri",
+    "",
+    "Risya",
+    "Salza",
+    "Alifah"
+   ],
+   "dp": true
+  },
+  {
+   "n": "Toyota Avanza",
+   "c": 3,
+   "l": [
+    [
+     "1",
+     ".",
+     "D"
+    ],
+    [
+     "2",
+     "3",
+     "4"
+    ],
+    [
+     "5",
+     "6",
+     "7"
+    ]
+   ],
+   "d": "Zulfan",
+   "s": [
+    "Mada",
+    "Dias",
+    "Yuli",
+    "Luluk",
+    "Nisrina",
+    "Tsalitsa",
+    "Zahro"
+   ],
+   "dp": true
+  },
+  {
+   "n": "Hiace ",
+   "c": 4,
+   "l": [
+    [
+     "1",
+     "15",
+     ".",
+     "D"
+    ],
+    [
+     ".",
+     "2",
+     "3",
+     "4"
+    ],
+    [
+     "5",
+     ".",
+     "6",
+     "7"
+    ],
+    [
+     "8",
+     ".",
+     "9",
+     "10"
+    ],
+    [
+     "11",
+     "12",
+     "13",
+     "14"
+    ]
+   ],
+   "d": "Bp. Supri",
+   "s": [
+    "Tsagif",
+    "Bu Intan",
+    "Fatin",
+    "Fatan",
+    "Syafa",
+    "Bp. Anton",
+    "Syakila",
+    "Kamila",
+    "Bu Indra",
+    "Kayyisa",
+    "Bp. Anang",
+    "Alfin",
+    "Bp. Budi",
+    "Ibi",
+    "Bu Indah"
+   ],
+   "dp": true
+  },
+  {
+   "n": "Bus Sekolah",
+   "c": 4,
+   "l": [
+    [
+     "2",
+     "1",
+     ".",
+     "D"
+    ],
+    [
+     ".",
+     "5",
+     "4",
+     "3"
+    ],
+    [
+     "9",
+     "8",
+     "7",
+     "6"
+    ],
+    [
+     ".",
+     "12",
+     "11",
+     "10"
+    ],
+    [
+     ".",
+     "15",
+     "14",
+     "13"
+    ],
+    [
+     "19",
+     "18",
+     "17",
+     "16"
+    ]
+   ],
+   "d": "",
+   "s": [
+    "Essam",
+    "Rama",
+    "Luthfiana",
+    "Sefia",
+    "Tasa",
+    "Aziz",
+    "Wisnu",
+    "Gio",
+    "Sandi",
+    "Gilman",
+    "Malik",
+    "Iman",
+    "Malan",
+    "Mishbah",
+    "Khasan",
+    "Hafidz",
+    "Gerbi",
+    "Ilham",
+    "Fadil"
+   ],
+   "dp": false
+  }
+ ],
+ "rab": [
+  {
+   "sec": "A. Transportasi (BBM & e-toll, Bekasi–Bandung–Santolo–Bekasi)"
+  },
+  {
+   "n": "BBM",
+   "q": 4,
+   "m": 1,
+   "l": "",
+   "a": 1000000,
+   "b": 1000000,
+   "s": "Kas famgeth",
+   "id": "xr6utll"
+  },
+  {
+   "n": "E-toll",
+   "q": 4,
+   "m": 1,
+   "l": "",
+   "a": 200000,
+   "b": 200000,
+   "s": "Kas famgeth",
+   "id": "t4in3i4"
+  },
+  {
+   "sec": "B. Tangkuban Perahu · Hari 1"
+  },
+  {
+   "n": "Tiket masuk orang",
+   "q": 46,
+   "m": 1,
+   "l": "P",
+   "a": 30000,
+   "b": 40000,
+   "s": "Kas famgeth",
+   "id": "nh5kl5i"
+  },
+  {
+   "n": "Tiket masuk mobil",
+   "q": 3,
+   "m": 1,
+   "l": "",
+   "a": 30000,
+   "b": 30000,
+   "s": "Kas famgeth",
+   "id": "l9cq7q0"
+  },
+  {
+   "n": "Tiket masuk bus",
+   "q": 1,
+   "m": 1,
+   "l": "",
+   "a": 125000,
+   "b": 135000,
+   "s": "Kas famgeth",
+   "id": "zrwlg30"
+  },
+  {
+   "n": "Parkir 4 unit (paket)",
+   "q": 1,
+   "m": 1,
+   "l": "",
+   "a": 25000,
+   "b": 135000,
+   "s": "Kas famgeth",
+   "id": "9w3sjsh"
+  },
+  {
+   "n": "Shuttle ontang-anting PP (opsional)",
+   "q": 25,
+   "m": 1,
+   "l": "",
+   "a": 10000,
+   "b": 10000,
+   "s": "Kas famgeth",
+   "id": "f0pz164"
+  },
+  {
+   "sec": "C. Pantai Santolo · Hari 2"
+  },
+  {
+   "n": "Tiket dewasa",
+   "q": 37,
+   "m": 1,
+   "l": "D",
+   "a": 10000,
+   "b": 10000,
+   "s": "Kas famgeth",
+   "id": "9b11a8o"
+  },
+  {
+   "n": "Tiket anak",
+   "q": 9,
+   "m": 1,
+   "l": "A",
+   "a": 5000,
+   "b": 7000,
+   "s": "Kas famgeth",
+   "id": "535ia4j"
+  },
+  {
+   "n": "Parkir mobil",
+   "q": 2,
+   "m": 1,
+   "l": "",
+   "a": 10000,
+   "b": 10000,
+   "s": "Kas famgeth",
+   "id": "2p2lnc6"
+  },
+  {
+   "n": "Parkir bus/Hiace",
+   "q": 2,
+   "m": 1,
+   "l": "",
+   "a": 15000,
+   "b": 30000,
+   "s": "Kas famgeth",
+   "id": "8z8hj9s"
+  },
+  {
+   "sec": "D. Konsumsi (tarif porsi = asumsi)"
+  },
+  {
+   "n": "H2 makan siang",
+   "q": 46,
+   "m": 1,
+   "l": "P",
+   "a": 20000,
+   "b": 30000,
+   "s": "Kas famgeth",
+   "id": "wcsj20u"
+  }
+ ],
+ "chk": [
+  [
+   "Beras, lauk ayam, wadah/bungkus nasi",
+   0,
+   ""
+  ],
+  [
+   "Cooler box / wadah tertutup untuk ayam",
+   0,
+   ""
+  ],
+  [
+   "Air minum, galon, gelas",
+   0,
+   ""
+  ],
+  [
+   "Kantong sampah",
+   0,
+   ""
+  ],
+  [
+   "P3K & obat pribadi (termasuk anak)",
+   0,
+   ""
+  ],
+  [
+   "Tikar, handuk, baju ganti (pantai)",
+   0,
+   ""
+  ],
+  [
+   "Kontak tuan rumah (Amal Sholeh) & sopir",
+   0,
+   ""
+  ]
+ ],
+ "anak": 7,
+ "dewasa": 43,
+ "iuranA": 50000,
+ "res": 0,
+ "start": "2026-12-23",
+ "pool": "",
+ "att": {},
+ "cols": [],
+ "contacts": [
+  {
+   "n": "Valens",
+   "r": "Sopir Innova",
+   "t": ""
+  },
+  {
+   "n": "Zulfan",
+   "r": "Sopir Avanza",
+   "t": ""
+  },
+  {
+   "n": "Amal Sholeh",
+   "r": "Tuan rumah Bandung Timur",
+   "t": ""
+  },
+  {
+   "n": "Darurat",
+   "r": "Nomor darurat",
+   "t": "112"
+  }
+ ],
+ "notes": {},
+ "grp": {},
+ "pay": {
+  "Valens": 100000,
+  "Bp. Mubin": 0,
+  "Bp. Ali": 100000,
+  "Bu Putri": 100000,
+  "Alifah": 100000,
+  "Zulfan": 100000,
+  "Dias": 100000,
+  "Yuli": 100000,
+  "Luluk": 100000,
+  "Nisrina": 100000,
+  "Tsalitsa": 100000,
+  "Zahro": 100000,
+  "Bp. Supri": 0,
+  "Fatan": 50000,
+  "Bu Intan": 100000,
+  "Fatin": 50000,
+  "Syafa": 50000,
+  "Bp. Anton": 100000,
+  "Syakila": 50000,
+  "Kamila": 50000,
+  "Bu Indra": 100000,
+  "Bp. Anang": 100000,
+  "Ibi": 100000,
+  "Rama": 100000,
+  "Essam": 100000,
+  "Luthfiana": 100000,
+  "Sefia": 100000,
+  "Tasa": 100000,
+  "Aziz": 100000,
+  "Wisnu": 100000,
+  "Gio": 100000,
+  "Sandi": 100000,
+  "Gilman": 100000,
+  "Malik": 100000,
+  "Iman": 100000,
+  "Malan": 100000,
+  "Mishbah": 100000,
+  "Khasan": 100000,
+  "Hafidz": 100000,
+  "Gerbi": 100000,
+  "Ilham": 100000,
+  "Fadil": 100000,
+  "Risya": 100000,
+  "Salza": 100000,
+  "Kayyisa": 50000,
+  "Mada": 100000,
+  "Bp. Budi": 100000
+ },
+ "real": {},
+ "planB": [
+  {
+   "j": "Lewati Braga (macet / telat)",
+   "k": "Braga",
+   "on": false
+  },
+  {
+   "j": "Ombak besar: ganti kegiatan pantai",
+   "k": "Wisata pantai",
+   "on": false
+  }
+ ],
+ "safe": "Santolo: main hanya di zona aman bendera, anak wajib didampingi, jangan berenang saat ombak besar, hitung peserta tiap jam.",
+ "wx": [
+  {
+   "n": "Tangkuban Perahu",
+   "lat": -6.77,
+   "lon": 107.6,
+   "day": 0
+  },
+  {
+   "n": "Bandung Timur",
+   "lat": -6.94,
+   "lon": 107.75,
+   "day": 0
+  },
+  {
+   "n": "Pantai Santolo",
+   "lat": -7.7,
+   "lon": 107.68,
+   "day": 1,
+   "sea": true
+  }
+ ],
+ "lateD": [],
+ "hcLead": 10,
+ "hcInit": 1,
+ "cp": [
+  {
+   "k": "tbl",
+   "t": "Peserta",
+   "h": [],
+   "r": [],
+   "ppl": 1
+  }
+ ],
+ "tabOrder": [
+  0,
+  1,
+  8,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "tabHide": [
+  7,
+  6,
+  5
+ ],
+ "tabName": {},
+ "tabIcon": {},
+ "fxInnova": 1,
+ "ppl": [
+  {
+   "n": "Valens",
+   "k": "Dewasa",
+   "g": "L",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bp. Mubin",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bp. Ali",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bu Putri",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Risya",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Salza",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Alifah",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Zulfan",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Mada",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Dias",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Yuli",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Luluk",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Nisrina",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Tsalitsa",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Zahro",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bp. Supri",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Tsagif",
+   "k": "Anak",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Supri",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bu Intan",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anang",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Fatin",
+   "k": "Anak",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anang",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Fatan",
+   "k": "Anak",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anang",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Syafa",
+   "k": "Anak",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anang",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bp. Anton",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Syakila",
+   "k": "Anak",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anton",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Kamila",
+   "k": "Anak",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anton",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bu Indra",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anton",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Kayyisa",
+   "k": "Anak",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Anton",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bp. Anang",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Alfin",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bp. Budi",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Ibi",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Bu Indah",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "Bp. Supri",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Essam",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Rama",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Luthfiana",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Sefia",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Tasa",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Aziz",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Wisnu",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Gio",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Sandi",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Gilman",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Malik",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Iman",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Malan",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Mishbah",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Khasan",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Hafidz",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Gerbi",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Ilham",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  },
+  {
+   "n": "Fadil",
+   "k": "Dewasa",
+   "g": "",
+   "u": "",
+   "h": "",
+   "f": "",
+   "a": "",
+   "s": "Pasti"
+  }
+ ],
+ "pcat": [
+  {
+   "n": "Dewasa",
+   "a": 0
+  },
+  {
+   "n": "Anak",
+   "a": 1
+  }
+ ],
+ "auto": 1,
+ "hcSel": "0.2",
+ "led": [
+  {
+   "id": "xp3h98i",
+   "t": "2026-12-20",
+   "k": "in",
+   "a": 100000,
+   "who": "Bp. Budi",
+   "d": "Iuran Bp. Budi"
+  },
+  {
+   "id": "mt27dh3",
+   "t": "2026-12-20",
+   "k": "in",
+   "a": 100000,
+   "who": "Bp. Budi",
+   "d": "Iuran Bp. Budi"
+  }
+ ],
+ "hc": {
+  "0.2": {}
+ },
+ "_rev": 1797751461133
+}{
+ "title": "Rencana Perjalanan Famgeth 23–24 Desember 2026",
+ "sub": "SABS → Tangkuban Perahu → Bandung Timur → Pantai Santolo → SABS",
+ "peserta": 50,
  "iuran": 100000,
  "days": [
   {
