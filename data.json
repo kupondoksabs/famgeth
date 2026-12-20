@@ -379,7 +379,8 @@
    "l": "",
    "a": 1000000,
    "b": 1000000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "0maqrhe"
   },
   {
    "n": "E-toll",
@@ -388,7 +389,8 @@
    "l": "",
    "a": 200000,
    "b": 200000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "c4v1czd"
   },
   {
    "sec": "B. Tangkuban Perahu · Hari 1"
@@ -400,7 +402,8 @@
    "l": "P",
    "a": 30000,
    "b": 40000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "6dq9b7g"
   },
   {
    "n": "Tiket masuk mobil",
@@ -409,7 +412,8 @@
    "l": "",
    "a": 30000,
    "b": 30000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "rvl9gry"
   },
   {
    "n": "Tiket masuk bus",
@@ -418,7 +422,8 @@
    "l": "",
    "a": 125000,
    "b": 135000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "zkez77v"
   },
   {
    "n": "Parkir 4 unit (paket)",
@@ -427,7 +432,8 @@
    "l": "",
    "a": 25000,
    "b": 135000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "r8sv2nv"
   },
   {
    "n": "Shuttle ontang-anting PP (opsional)",
@@ -436,7 +442,8 @@
    "l": "",
    "a": 10000,
    "b": 10000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "wyngv1u"
   },
   {
    "sec": "C. Pantai Santolo · Hari 2"
@@ -448,7 +455,8 @@
    "l": "D",
    "a": 10000,
    "b": 10000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "6wydvtx"
   },
   {
    "n": "Tiket anak",
@@ -457,7 +465,8 @@
    "l": "A",
    "a": 5000,
    "b": 7000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "rw5koca"
   },
   {
    "n": "Parkir mobil",
@@ -466,7 +475,8 @@
    "l": "",
    "a": 10000,
    "b": 10000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "okt3e0c"
   },
   {
    "n": "Parkir bus/Hiace",
@@ -475,7 +485,8 @@
    "l": "",
    "a": 15000,
    "b": 30000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "j2tcyte"
   },
   {
    "sec": "D. Konsumsi (tarif porsi = asumsi)"
@@ -487,7 +498,8 @@
    "l": "P",
    "a": 20000,
    "b": 30000,
-   "s": "Kas famgeth"
+   "s": "Kas famgeth",
+   "id": "kslfo06"
   }
  ],
  "chk": [
@@ -528,35 +540,14 @@
   ]
  ],
  "anak": 7,
- "dewasa": 42,
+ "dewasa": 43,
  "iuranA": 50000,
  "res": 0,
  "start": "2026-12-23",
  "pool": "",
  "att": {},
  "cols": [],
- "contacts": [
-  {
-   "n": "Valens",
-   "r": "Sopir Innova",
-   "t": ""
-  },
-  {
-   "n": "Zulfan",
-   "r": "Sopir Avanza",
-   "t": ""
-  },
-  {
-   "n": "Amal Sholeh",
-   "r": "Tuan rumah Bandung Timur",
-   "t": ""
-  },
-  {
-   "n": "Darurat",
-   "r": "Nomor darurat",
-   "t": "112"
-  }
- ],
+ "contacts": [],
  "notes": {},
  "grp": {},
  "pay": {
@@ -583,7 +574,6 @@
   "Syakila": 50000,
   "Kamila": 50000,
   "Bu Indra": 100000,
-  "Icha": 50000,
   "Bp. Anang": 100000,
   "Ibi": 100000,
   "Rama": 100000,
@@ -604,7 +594,8 @@
   "Hafidz": 100000,
   "Gerbi": 100000,
   "Ilham": 100000,
-  "Fadil": 100000
+  "Fadil": 100000,
+  "Kayyisa": 50000
  },
  "real": {},
  "planB": [
@@ -924,7 +915,7 @@
    "s": "Pasti"
   },
   {
-   "n": "Icha",
+   "n": "Kayyisa",
    "k": "Anak",
    "g": "",
    "u": "",
@@ -982,16 +973,6 @@
    "f": "Bp. Supri",
    "a": "",
    "s": "Pasti"
-  },
-  {
-   "n": "Ponde",
-   "k": "Dewasa",
-   "g": "",
-   "u": "",
-   "h": "",
-   "f": "",
-   "a": "",
-   "s": "Batal"
   },
   {
    "n": "Essam",
@@ -1193,5 +1174,11 @@
    "n": "Anak",
    "a": 1
   }
- ]
+ ],
+ "auto": 1,
+ "led": [],
+ "hc": {
+  "0.2": {}
+ },
+ "hcSel": "0.2"
 }
