@@ -8,13 +8,15 @@ const say=m=>{$('#st').textContent=m;clearTimeout(say.t);say.t=setTimeout(()=>$(
 const save=()=>{if(RO)return;syncC();try{localStorage.setItem(KEY,JSON.stringify(S));say('Tersimpan')}catch(e){say('Gagal menyimpan')}};
 const set=(p,v)=>{const k=p.split('.'),l=k.pop();k.reduce((o,x)=>o[x],S)[l]=v};
 const ed=(p,v)=>`<span class="ed" contenteditable="${RO?'false':'plaintext-only'}" data-p="${p}">${esc(v)}</span>`;
-let pf={q:'',k:''},CM={};
+let pf=Object.assign({q:'',k:'',s:'',d:1},(()=>{try{const o=JSON.parse(localStorage.getItem('famgeth-psort'))||{};return{s:o.s||'',d:o.d<0?-1:1}}catch(e){return{}}})()),CM={};
+const psave=()=>{try{localStorage.setItem('famgeth-psort',JSON.stringify({s:pf.s,d:pf.d}))}catch(e){}};
 const key=n=>String(n||'').trim().toLowerCase();
-const cnt=()=>{const a=S.ppl.filter(x=>x.s!=='Batal');return{d:a.filter(x=>x.k!=='Anak').length,a:a.filter(x=>x.k==='Anak').length}};
-const syncC=()=>{if(S.auto!=0&&S.ppl.length){const c=cnt();S.dewasa=c.d;S.anak=c.a}CM={};S.ppl.forEach(p=>{if(p.s!=='Batal')CM[key(p.n)]=p.k})};
+/* satu-satunya sumber hitungan: peserta aktif (bukan Batal), Anak = kategori 'Anak', selain itu Dewasa. d + a = t */
+const cnt=()=>{const a=S.ppl.filter(x=>x.s!=='Batal'),k=a.filter(x=>x.k==='Anak').length;return{d:a.length-k,a:k,t:a.length,b:S.ppl.length-a.length}};
+const syncC=()=>{if(S.auto!=0&&S.ppl.length){const c=cnt();S.dewasa=c.d;S.anak=c.a;S.peserta=c.t}CM={};S.ppl.forEach(p=>{if(p.s!=='Batal')CM[key(p.n)]=p.k})};
 const kt=n=>{const c=CM[key(n)];return c==='Anak'?'<span class="kt a" title="Anak">A</span>':c?'<span class="kt d" title="Dewasa">D</span>':''};
-const ksum=()=>{const c=cnt();return`<div class="ksum"><span><span class="kt d">D</span> Dewasa ${c.d}</span><span><span class="kt a">A</span> Anak ${c.a}</span></div>`};
-const vc=v=>{let d=0,a=0;v.s.concat(v.dp?[v.d]:[]).forEach(x=>{const c=CM[key(x)];if(c==='Anak')a++;else if(c)d++});return d+' dewasa · '+a+' anak'};
+const ksum=()=>{const c=cnt();return`<div class="ksum"><span>Total ${c.t}</span><span><span class="kt d">D</span> Dewasa ${c.d}</span><span><span class="kt a">A</span> Anak ${c.a}</span></div>`};
+const vc=v=>{let d=0,a=0,u=0;v.s.concat(v.dp?[v.d]:[]).forEach(x=>{if(!String(x||'').trim())return;const c=CM[key(x)];if(c==='Anak')a++;else if(c)d++;else u++});return d+' dewasa · '+a+' anak'+(u?' · '+u+' tak terdaftar/batal':'')};
 const so=(p,v,o)=>`<select data-p="${p}">${o.map(x=>`<option ${x==v?'selected':''}>${esc(x)}</option>`).join('')}</select>`;
 const seated=()=>S.veh.reduce((n,v)=>n+v.s.filter(x=>x.trim()).length+(v.dp&&v.d.trim()?1:0),0);
 const Pn=()=>(+S.dewasa||0)+(+S.anak||0),base=r=>r.l==='P'?Pn():r.l==='D'?+S.dewasa:r.l==='A'?+S.anak:+r.q||0,qty=r=>base(r)*(+r.m||1);
@@ -37,12 +39,26 @@ function pDenah(){const m={};S.veh.forEach(v=>v.s.concat(v.d).forEach(x=>{x=x.tr
  return`<p class="note">Ketik nama di kursi. Untuk menukar, ketuk nomor kursi lalu nomor kursi lain. Merah = nama ganda.</p><div class="fleet">`+S.veh.map((v,vi)=>`<div class="card veh"><h3>${ed(`veh.${vi}.n`,v.n)}<span class="occ">${v.s.filter(x=>x.trim()).length} / ${v.s.length}</span></h3><p class="note" style="margin:-4px 0 8px">${vc(v)}</p><div class="cab" style="grid-template-columns:repeat(${v.c},1fr)">`+v.l.flat().map(c=>{if(c==='.')return'<div></div>';if(c==='D')return`<div class="seat drv"><small>SOPIR</small>${kt(v.d)}<input data-p="veh.${vi}.d" value="${esc(v.d)}" placeholder="sopir" aria-label="Sopir"></div>`;const i=c-1,x=(v.s[i]||'').trim().toLowerCase();
  return`<div class="seat ${x?m[x]>1?'dup':'full':''} ${CM[x]==='Anak'?'kid':''} ${sel&&sel[0]==vi&&sel[1]==i?'sel':''}"><small data-act="sel" data-i="${vi}.${i}">${c}</small>${kt(v.s[i])}<input data-p="veh.${vi}.s.${i}" value="${esc(v.s[i])}" placeholder="kosong" aria-label="Kursi ${c}"></div>`}).join('')+`</div></div>`).join('')+'</div>'}
 function psum(){const c=cnt(),t=target(),d=paid(),seat=new Set();S.veh.forEach(v=>v.s.concat(v.d).forEach(x=>x.trim()&&seat.add(key(x))));const no=S.ppl.filter(x=>x.s!=='Batal'&&!seat.has(key(x.n))).length;
-return[['Dewasa',c.d+' orang'],['Anak',c.a+' orang'],['Batal',S.ppl.length-c.d-c.a],['Iuran terkumpul',rp(d)+' / '+rp(t)],['Kekurangan',`<span class="${t-d>0?'neg':''}">${rp(Math.max(0,t-d))}</span>`],['Belum dapat kursi',`<span class="${no?'neg':''}">${no} orang</span>`]].map(x=>`<div class="card"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}
+return[['Total peserta',c.t+' orang'],['Dewasa',c.d+' orang'],['Anak',c.a+' orang'],['Batal',c.b],['Iuran terkumpul',rp(d)+' / '+rp(t)],['Kekurangan',`<span class="${t-d>0?'neg':''}">${rp(Math.max(0,t-d))}</span>`],['Belum dapat kursi',`<span class="${no?'neg':''}">${no} orang</span>`]].map(x=>`<div class="card"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}
+const SORTS=[['','Urutan input'],['n','Nama'],['k','Kategori'],['g','L/P'],['u','Umur'],['f','Keluarga'],['s','Status'],['due','Kekurangan iuran'],['v','Kendaraan']];
+const psort=seat=>{if(!pf.s)return()=>0;const dir=pf.d<0?-1:1,col=new Intl.Collator('id',{numeric:true,sensitivity:'base'}),
+ val=({x})=>pf.s==='u'?parseInt(x.u,10):pf.s==='due'?(x.s==='Batal'?NaN:(x.k==='Anak'?S.iuranA:S.iuran)-(+S.pay[x.n]||0)):pf.s==='v'?(seat[key(x.n)]||''):String(x[pf.s]??'').trim();
+ return(A,B)=>{const a=val(A),b=val(B),ea=a===''||Number.isNaN(a),eb=b===''||Number.isNaN(b);if(ea||eb)return ea&&eb?A.i-B.i:ea?1:-1;/* kosong selalu di bawah */
+  const r=typeof a==='number'?a-b:col.compare(a,b);return r?r*dir:A.i-B.i}};
+function pwarn(){const w=[],seen={},dup=[];
+ S.ppl.forEach(x=>{const k=key(x.n);if(!k)return;if(seen[k]&&!dup.includes(x.n))dup.push(x.n);seen[k]=1;const u=parseInt(x.u,10);
+  if(x.s!=='Batal'&&u>=0){if(x.k!=='Anak'&&u<=12)w.push(x.n+': umur '+u+' tetapi kategori Dewasa');else if(x.k==='Anak'&&u>=17)w.push(x.n+': umur '+u+' tetapi kategori Anak')}});
+ if(dup.length)w.unshift('Nama ganda (hitungan per kendaraan dan absen bisa keliru): '+dup.join(', '));
+ const act=new Set(S.ppl.filter(x=>x.s!=='Batal').map(x=>key(x.n))),bad=new Set();
+ S.veh.forEach(v=>v.s.concat(v.dp?[v.d]:[]).forEach(x=>{if(String(x||'').trim()&&!act.has(key(x)))bad.add(String(x).trim())}));
+ if(bad.size)w.push('Ada di denah tetapi tidak terdaftar atau Batal: '+[...bad].join(', '));
+ return w.length?`<div class="card wn"><b>Perlu dicek (${w.length})</b>${w.map(x=>`<span class="sub">${esc(x)}</span>`).join('')}</div>`:''}
 function ptable(){const q=key(pf.q),seat={},cats=S.pcat.map(c=>c.n);S.veh.forEach(v=>v.s.concat(v.d).forEach(x=>{if(x.trim())seat[key(x)]=v.n.trim()}));
-return S.ppl.map((x,i)=>({x,i})).filter(({x})=>(!q||key(x.n+' '+x.f+' '+x.a).includes(q))&&(!pf.k||(pf.k==='Batal'?x.s==='Batal':x.k===pf.k&&x.s!=='Batal'))).map(({x,i})=>{const due=x.s==='Batal'?0:x.k==='Anak'?S.iuranA:S.iuran,py=+S.pay[x.n]||0,sv=seat[key(x.n)],I=(f,w,ex='')=>`<input data-p="ppl.${i}.${f}" value="${esc(x[f])}" style="width:${w}px" ${ex}>`;
+return S.ppl.map((x,i)=>({x,i})).filter(({x})=>(!q||key(x.n+' '+x.f+' '+x.a).includes(q))&&(!pf.k||(pf.k==='Batal'?x.s==='Batal':x.k===pf.k&&x.s!=='Batal'))).sort(psort(seat)).map(({x,i})=>{const due=x.s==='Batal'?0:x.k==='Anak'?S.iuranA:S.iuran,py=+S.pay[x.n]||0,sv=seat[key(x.n)],I=(f,w,ex='')=>`<input data-p="ppl.${i}.${f}" value="${esc(x[f])}" style="width:${w}px" ${ex}>`;
 return`<tr class="${x.s==='Batal'?'off':''}"><td><span class="kt ${x.k==='Anak'?'a':'d'}">${x.k==='Anak'?'A':'D'}</span> ${I('n',130)}</td><td>${so(`ppl.${i}.k`,x.k,cats)}</td><td>${so(`ppl.${i}.g`,x.g,['','L','P'])}</td><td>${I('u',54,'inputmode="numeric"')}</td><td>${I('h',120,'inputmode="tel"')}</td><td>${I('f',110)}</td><td>${I('a',150,'placeholder="alergi / catatan"')}</td><td>${so(`ppl.${i}.s`,x.s,['Pasti','Batal'])}</td><td class="n"><input class="num" inputmode="numeric" data-y="${encodeURIComponent(x.n)}" value="${py?fm(py):''}">${due?`<br><small class="${py>=due?'':'neg'}">${py>=due?'Lunas':'Kurang '+rp(due-py)}</small>`:''}</td><td>${sv?esc(sv):x.s==='Batal'?'':'<span class="neg">belum</span>'}</td><td><button class="x" data-act="pdel" data-i="${i}" aria-label="Hapus">×</button></td></tr>`}).join('')||'<tr><td colspan="11">Tidak ada peserta yang cocok.</td></tr>'}
+const TH2=(k,l)=>`<th class="srt" data-act="ps" data-i="${k}" title="Urutkan menurut ${l}" ${pf.s===k?`aria-sort="${pf.d<0?'descending':'ascending'}"`:''}>${l}</th>`;
 function pPeserta(){
-return`<p class="note">Database peserta. Kategori Dewasa/Anak menentukan tarif iuran dan jumlah otomatis di Anggaran. Peserta berstatus Batal tidak dihitung.</p><div class="sum" id="psum">${psum()}</div><div class="pf"><input id="pq" type="search" placeholder="Cari nama, keluarga, catatan…" value="${esc(pf.q)}">${[['','Semua'],['Dewasa','Dewasa'],['Anak','Anak'],['Batal','Batal']].map(f=>`<button class="${pf.k===f[0]?'':'ghost'}" data-act="pf" data-i="${f[0]}">${f[1]}</button>`).join('')}</div><div class="sc"><table class="tbl"><tr><th>Nama</th><th>Kategori</th><th>L/P</th><th>Umur</th><th>No. HP</th><th>Keluarga</th><th>Alergi / catatan</th><th>Status</th><th>Iuran (Rp)</th><th>Kendaraan</th><th></th></tr><tbody id="ptb">${ptable()}</tbody></table></div><p><button class="add" data-act="padd">+ Tambah peserta</button></p>
+return`<p class="note">Database peserta. Kategori Dewasa/Anak menentukan tarif iuran dan jumlah otomatis di Anggaran. Peserta berstatus Batal tidak dihitung.</p><div class="sum" id="psum">${psum()}</div><div id="pwarn">${pwarn()}</div><div class="pf"><input id="pq" type="search" placeholder="Cari nama, keluarga, catatan…" value="${esc(pf.q)}"><select id="psort" aria-label="Urutkan daftar peserta">${SORTS.map(o=>`<option value="${o[0]}" ${pf.s===o[0]?'selected':''}>${o[0]?'Urutkan: ':''}${o[1]}</option>`).join('')}</select><button class="ghost" data-act="psd" aria-label="Balik arah urutan" title="Balik arah urutan" ${pf.s?'':'disabled'}>${pf.d<0?'↓ Z–A / besar':'↑ A–Z / kecil'}</button>${[['','Semua'],['Dewasa','Dewasa'],['Anak','Anak'],['Batal','Batal']].map(f=>`<button class="${pf.k===f[0]?'':'ghost'}" data-act="pf" data-i="${f[0]}">${f[1]}</button>`).join('')}</div><div class="sc"><table class="tbl"><tr>${TH2('n','Nama')}${TH2('k','Kategori')}${TH2('g','L/P')}${TH2('u','Umur')}<th>No. HP</th>${TH2('f','Keluarga')}<th>Alergi / catatan</th>${TH2('s','Status')}${TH2('due','Iuran (Rp)')}${TH2('v','Kendaraan')}<th></th></tr><tbody id="ptb">${ptable()}</tbody></table></div><p><button class="add" data-act="padd">+ Tambah peserta</button></p>
 <h2 class="h2">Kontak penting</h2>${S.contacts.map((c,i)=>`<div class="card chk"><input type="text" data-p="contacts.${i}.n" value="${esc(c.n)}" placeholder="Nama"><input type="text" data-p="contacts.${i}.r" value="${esc(c.r)}" placeholder="Peran"><input type="text" inputmode="tel" data-p="contacts.${i}.t" value="${esc(c.t)}" placeholder="No. HP">${c.t?`<a href="tel:${esc(c.t)}">Telepon</a>`:'<span></span>'}<button class="x" data-act="kdel" data-i="${i}" aria-label="Hapus">×</button></div>`).join('')}<button class="add" data-act="kadd">+ Kontak</button>`}
 function pRab(){const num=(p,l,x)=>`<label>${l}<input ${x&&S.auto!=0&&S.ppl.length?'disabled':''} inputmode="numeric" data-p="${p}" data-n value="${fm(S[p])}"></label>`,O=[['','manual'],['P','peserta'],['D','dewasa'],['A','anak']];
 let h=`<p class="note">Jumlah bisa manual atau otomatis mengikuti jumlah peserta / dewasa / anak, lalu dikali pengali.</p><div class="par"><label>Jumlah otomatis<input type="checkbox" data-p="auto" ${S.auto!=0?'checked':''}></label>${num('dewasa','Dewasa',1)}${num('anak','Anak',1)}${num('iuran','Iuran dewasa (Rp)')}${num('iuranA','Iuran anak (Rp)')}${num('res','Cadangan kas (%)')}</div><div class="sc"><table class="tbl"><tr><th>Komponen</th><th>Jumlah</th><th>×</th><th>Tarif min</th><th>Tarif max</th><th>Sumber</th><th>Sub min</th><th>Sub max</th><th></th></tr>`;
@@ -76,11 +92,11 @@ if(d.y){S.pay[decodeURIComponent(d.y)]=+t.value.replace(/\D/g,'')||0;t.value=S.p
  if(!d.p)return;let v=t.type==='checkbox'?(t.checked?1:0):t.isContentEditable?t.textContent.replace(/\n/g,' '):t.value;
  if('n'in d){const dg=t.value.replace(/\D/g,'');v=+dg||0;t.value=dg?(+dg).toLocaleString('id-ID'):''}
 const mn=/^ppl\.(\d+)\.n$/.exec(d.p);if(mn){const o=S.ppl[mn[1]].n;if(S.pay[o]!==undefined){S.pay[v]=S.pay[o];delete S.pay[o]}}
- set(d.p,v);save();rabTot();stats()});
-document.addEventListener('change',e=>{if(e.target.dataset.p&&/^(veh\.\d+\.(s|d)|planB\.\d+\.(on|k)|rab\.\d+\.l|ppl\.\d+\.[knsg]|auto|dewasa|anak)/.test(e.target.dataset.p)){render()}});
+ set(d.p,v);save();rabTot();stats();const w=$('#pwarn');if(w)w.innerHTML=pwarn()});
+document.addEventListener('change',e=>{if(e.target.id==='psort'){pf.s=e.target.value;pf.d=pf.s==='due'?-1:1;psave();render();return}if(e.target.dataset.p&&/^(veh\.\d+\.(s|d)|planB\.\d+\.(on|k)|rab\.\d+\.l|ppl\.\d+\.[knsg]|auto|dewasa|anak)/.test(e.target.dataset.p)){render()}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.isContentEditable){e.preventDefault();e.target.blur()}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,i=b.dataset.i;let ch=1;
- if(RO&&!['tab','wa','wa2','print','theme','inst','pf'].includes(a))return;
+ if(RO&&!['tab','wa','wa2','print','theme','inst','pf','ps','psd'].includes(a))return;
  if(a==='tab')tab=+i;
  else if(a==='rdel'){const[d,r]=i.split('.');S.days[d].rows.splice(r,1)}
  else if(a==='radd')S.days[i].rows.push(['08.00','Kegiatan baru','Lokasi','—','—']);
@@ -105,6 +121,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
  else if(a==='exp'){dl('data.json',new Blob([JSON.stringify(S,null,1)],{type:'application/json'}));ch=0}
  else if(a==='imp'){const f=document.createElement('input');f.type='file';f.accept='.json';f.onchange=()=>f.files[0].text().then(t=>{try{const j=JSON.parse(t);if(!j.days||!j.veh)throw 0;S=j;save();load2()}catch(x){alert("File tidak valid. Pilih file 'data.json' hasil simpan.")}});f.click();return}
  else if(a==='pull'){pull();return}
+ else if(a==='ps'||a==='psd'){if(a==='psd'||pf.s===i)pf.d=-pf.d;else{pf.s=i;pf.d=i==='due'?-1:1}psave();render();ch=0}
  else if(a==='pf')pf.k=i;
  else if(a==='rst'){if(!confirm('Semua perubahan hilang dan kembali ke data awal. Lanjutkan?'))return;localStorage.removeItem(KEY);location.reload();return}
  if(ch){save();render();if(a==='tab')scrollTo(0,0)}
