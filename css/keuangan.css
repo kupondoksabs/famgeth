@@ -1,5 +1,5 @@
 /* Famgeth · keuangan.css — komponen tab Kas. Token ada di app.css */
-.bar{height:8px;background:var(--tint);border-radius:var(--r-full);overflow:hidden;margin-top:var(--s2)}.bar i{display:block;height:100%;width:0;background:var(--okb);border-radius:var(--r-full);transition:width .9s var(--ez)}.bar i.over{background:var(--bad)}
-.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--s3);align-items:end}.kf label{display:grid;gap:var(--s1);font-size:var(--fs-cap);color:var(--mute);font-weight:600}.kf input,.kf select{width:100%}
-.le{display:grid;grid-template-columns:1fr auto auto;gap:var(--s3);align-items:center;margin-bottom:var(--s2);animation:up .3s var(--ez)}.le small{display:block;color:var(--mute);font-size:var(--fs-cap)}.le label{font-size:var(--fs-cap);display:flex;gap:var(--s2);align-items:center;margin-top:var(--s1)}
+.bar{height:8px;background:var(--subtle);border-radius:var(--r-full);overflow:hidden;margin-top:var(--s2)}.bar i{display:block;height:100%;width:0;background:var(--ink);border-radius:var(--r-full);transition:width .9s var(--ez)}.bar i.over{background:var(--bad)}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--s3);align-items:end}.kf label{display:grid;gap:var(--s1);font-size:var(--fs-cap);line-height:1.65;color:var(--mute);font-weight:400}.kf input,.kf select{width:100%}
+.le{display:grid;grid-template-columns:1fr auto auto;gap:var(--s3);align-items:center;margin-bottom:var(--s2);animation:up .3s var(--ez)}.le small{display:block;color:var(--mute);font-size:var(--fs-cap);line-height:1.65}.le label{font-size:var(--fs-cap);display:flex;gap:var(--s2);align-items:center;margin-top:var(--s1)}
 .ia{color:var(--okb)}.oa{color:var(--bad)}
